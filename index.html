@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Skills: open-source skills for AI agents</title>
-<meta name="description" content="AI Skills is an open-source organization building agent skills: reusable, documented workflows that AI agents can follow. First project: skillcraft, vertical explainer videos from a script.">
+<title>AI Skills: an open organization building open-source projects together</title>
+<meta name="description" content="AI Skills is an open organization where anyone can build open-source projects in public, together. Mission: make useful tools and agent skills that anyone can read, use and improve. First project: skillcraft.">
 <link rel="canonical" href="https://aiskills-dev.github.io/">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Skills">
-<meta property="og:title" content="AI Skills: open-source skills for AI agents">
-<meta property="og:description" content="Reusable, documented workflows that AI agents can follow. First project: skillcraft, short vertical explainer videos.">
+<meta property="og:title" content="AI Skills: an open organization building open-source projects together">
+<meta property="og:description" content="An open organization building open-source projects together, in public. Anyone can propose, build and improve. First project: skillcraft.">
 <meta property="og:url" content="https://aiskills-dev.github.io/">
 <meta property="og:image" content="https://aiskills-dev.github.io/skillcraft/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI Skills: open-source skills for AI agents">
-<meta name="twitter:description" content="Reusable, documented workflows that AI agents can follow. First project: skillcraft.">
+<meta name="twitter:title" content="AI Skills: an open organization building open-source projects together">
+<meta name="twitter:description" content="An open organization building open-source projects together, in public.">
 <meta name="twitter:image" content="https://aiskills-dev.github.io/skillcraft/assets/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aiskills-dev.github.io/#org","name":"AI Skills","url":"https://aiskills-dev.github.io/","sameAs":["https://github.com/aiskills-dev"],"description":"Open-source organization building agent skills: reusable, documented workflows for AI agents."},{"@type":"WebSite","name":"AI Skills","url":"https://aiskills-dev.github.io/","publisher":{"@id":"https://aiskills-dev.github.io/#org"}},{"@type":"SoftwareSourceCode","name":"skillcraft","codeRepository":"https://github.com/aiskills-dev/skillcraft","programmingLanguage":["Python","JavaScript"],"license":"https://opensource.org/licenses/MIT","url":"https://aiskills-dev.github.io/skillcraft/","description":"Vertical explainer video generator with word-synced captions, packaged as an agent Skill.","author":{"@id":"https://aiskills-dev.github.io/#org"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aiskills-dev.github.io/#org","name":"AI Skills","url":"https://aiskills-dev.github.io/","sameAs":["https://github.com/aiskills-dev"],"description":"Open organization building open-source projects together, in public. Anyone can propose, build and improve."},{"@type":"WebSite","name":"AI Skills","url":"https://aiskills-dev.github.io/","publisher":{"@id":"https://aiskills-dev.github.io/#org"}},{"@type":"SoftwareSourceCode","name":"skillcraft","codeRepository":"https://github.com/aiskills-dev/skillcraft","programmingLanguage":["Python","JavaScript"],"license":"https://opensource.org/licenses/MIT","url":"https://aiskills-dev.github.io/skillcraft/","description":"Vertical explainer video generator with word-synced captions, packaged as an agent Skill.","author":{"@id":"https://aiskills-dev.github.io/#org"}}]}</script>
 <style>
 @font-face{font-family:Sans;src:url(https://aiskills-dev.github.io/skillcraft/assets/fonts/sans.ttf);font-weight:200 800;font-display:swap}
 @font-face{font-family:Mono;src:url(https://aiskills-dev.github.io/skillcraft/assets/fonts/mono.ttf);font-weight:100 800;font-display:swap}
@@ -59,36 +59,56 @@ h2{font:800 clamp(28px,4vw,46px)/1.05 Sans,system-ui,sans-serif;letter-spacing:-
 .next{border:2.5px dashed var(--ink);border-radius:16px;padding:26px;background:#ffffffaa}
 pre{background:#fff;border:2.5px solid var(--ink);border-radius:14px;padding:18px;overflow:auto;font:500 13.5px/1.6 Mono,monospace;box-shadow:6px 6px 0 var(--ink)}
 footer{padding:50px 0 70px;font-size:15px}
-@media(max-width:820px){.hero,.proj,.what,.vids{grid-template-columns:1fr}}
+.what{grid-template-columns:repeat(3,1fr)}@media(max-width:820px){.hero,.proj,.what,.vids{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><b>ai skills</b><div class="r"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contribute">Contribute</a><a href="https://github.com/aiskills-dev">GitHub</a></div></nav>
+<nav><b>ai skills</b><div class="r"><a href="#mission">Mission</a><a href="#principles">Principles</a><a href="#join">Join</a><a href="#projects">Projects</a><a href="https://github.com/aiskills-dev">GitHub</a></div></nav>
 <header class="hero">
 <div>
-<h1>Open-source <mark>skills</mark> for AI agents.</h1>
-<p class="sub">AI Skills builds agent skills: small, documented workflows with clear inputs, outputs and checks, so an AI agent does the same job the same way every time. Everything here is open source and MIT licensed.</p>
-<div class="cta"><a class="btn" href="https://github.com/aiskills-dev">See the repos on GitHub</a><a class="btn alt" href="#projects">First project: skillcraft</a></div>
+<h1>An open organization that builds <mark>open source</mark> together.</h1>
+<p class="sub">AI Skills is open to anyone who wants to build. We start projects in public, review everything in public and keep every line free to use. Bring an idea, a fix or a question.</p>
+<div class="cta"><a class="btn" href="#join">Join the build</a><a class="btn alt" href="#projects">See the projects</a></div>
 </div>
 <div class="phone"><video src="https://aiskills-dev.github.io/skillcraft/videos/rewindcraft.mp4" poster="https://aiskills-dev.github.io/skillcraft/assets/gallery/rewind-hook.jpg" controls playsinline preload="none" aria-label="skillcraft example video"></video></div>
 </header>
 
-<section id="about">
-<h2>What is an agent skill?</h2>
+<section id="mission">
+<div class="lab">Our mission</div>
+<h2>Build useful things in the open, and make them easy for anyone to use, learn from and improve.</h2>
+<p style="max-width:46em">We focus on tools and agent skills: small, documented workflows that AI agents and people can follow. A project here is not finished when it ships. It is finished when a stranger can read it, run it and send a fix.</p>
+</section>
+
+<section id="principles">
+<h2>How we work</h2>
 <div class="what">
-<div class="card"><q>inputs</q><p>What the agent needs before it starts: a topic, an audience, a source of facts.</p></div>
-<div class="card"><q>steps</q><p>A written procedure the agent follows, with the tools and commands to run.</p></div>
-<div class="card"><q>checks</q><p>What to verify before delivery, and when a human reviews the result.</p></div>
+<div class="card"><q>open</q><p>Code, discussion and decisions happen in public repositories.</p></div>
+<div class="card"><q>free</q><p>Projects use permissive licenses, MIT so far. Use them, change them, ship them.</p></div>
+<div class="card"><q>documented</q><p>A README and a clear way to run it come first. If it is hard to start, we fix that before adding features.</p></div>
+<div class="card"><q>reviewed</q><p>Changes enter the main branch through pull requests, with a human review and checks before delivery.</p></div>
+<div class="card"><q>honest</q><p>We credit what we build on, show real results and do not make claims we cannot check.</p></div>
+<div class="card"><q>welcoming</q><p>Beginners are welcome. Questions are contributions too.</p></div>
 </div>
-<p style="margin-top:18px;max-width:46em">A skill lives in a plain repository: a <code>SKILL.md</code> file next to the code it uses. You can read it, fork it and change it. Agents that support skills load it when the task calls for it.</p>
+</section>
+
+<section id="join">
+<h2>How to take part</h2>
+<div class="what">
+<div class="card"><div class="lab">1 / Use and report</div><p>Try a project and open an issue with what broke or what you would want next.</p></div>
+<div class="card"><div class="lab">2 / Fix and improve</div><p>Pick an open issue, especially ones labeled <code>good first issue</code>, and send a pull request.</p></div>
+<div class="card"><div class="lab">3 / Propose a project</div><p>Have an idea that fits the mission? Open an issue on the <a href="https://github.com/aiskills-dev/aiskills-dev.github.io/issues">organization site repo</a> describing the problem and who it helps.</p></div>
+</div>
+<pre style="margin-top:24px">git clone https://github.com/aiskills-dev/skillcraft
+cd skillcraft
+pip install -r requirements.txt</pre>
 </section>
 
 <section id="projects">
 <h2>Projects</h2>
 <div class="proj">
 <div class="card">
-<div class="lab">Project 01</div>
+<div class="lab">Project 01 / active</div>
 <h3>skillcraft</h3>
 <p>Turns a script and a few scene blocks into a vertical 9:16 MP4 with narration, word-by-word captions and a progress bar. It ships as an agent skill, so an agent can take a technical topic and produce the video, with a human reviewing it before anything is posted.</p>
 <div class="tags"><span>Python</span><span>JavaScript</span><span>ffmpeg</span><span>MIT</span></div>
@@ -102,35 +122,17 @@ footer{padding:50px 0 70px;font-size:15px}
 <figure><img loading="lazy" src="https://aiskills-dev.github.io/skillcraft/assets/gallery/oss-search.jpg" alt="Frame from the open source store example video" width="360" height="640"><figcaption>open source store</figcaption></figure>
 <figure><img loading="lazy" src="https://aiskills-dev.github.io/skillcraft/assets/gallery/rec-api.jpg" alt="Frame from the receita example video" width="360" height="640"><figcaption>receita</figcaption></figure>
 </div>
+<p style="margin-top:6px">Example videos are narrated in Brazilian Portuguese. <a href="https://aiskills-dev.github.io/skillcraft/#videos">Watch them all</a>.</p>
 </div>
 </div>
-
-<h2 style="margin-top:50px;font-size:30px">Watch examples</h2>
-<div class="vids">
-<a href="https://aiskills-dev.github.io/skillcraft/videos/repo-janela.mp4"><b>repo showcase</b>a repo in a browser window, narrated</a>
-<a href="https://aiskills-dev.github.io/skillcraft/videos/duvida-framework.mp4"><b>dev question</b>what is a framework</a>
-<a href="https://aiskills-dev.github.io/skillcraft/videos/rewindcraft.mp4"><b>rewindcraft</b>GitHub commit graph as a card</a>
-<a href="https://aiskills-dev.github.io/skillcraft/videos/tpl-top-5.mp4"><b>top 5</b>template: ranked list</a>
-<a href="https://aiskills-dev.github.io/skillcraft/videos/tpl-passo-a-passo.mp4"><b>step by step</b>template: how-to</a>
-<a href="https://aiskills-dev.github.io/skillcraft/videos/tpl-mito-vs-fato.mp4"><b>myth vs fact</b>template: side-by-side claims</a>
-</div>
-<p style="margin-top:16px">The example videos are narrated in Brazilian Portuguese. More on the <a href="https://aiskills-dev.github.io/skillcraft/#videos">skillcraft page</a>.</p>
 </section>
 
 <section>
 <div class="next">
-<div class="lab">Next</div>
-<h2 style="font-size:32px;margin-bottom:12px">More skills are coming.</h2>
-<p>New skill repos will be listed here as they are published. Until then, skillcraft is the only one.</p>
+<div class="lab">Project 02 / your idea</div>
+<h2 style="font-size:32px;margin-bottom:12px">The next project can be yours.</h2>
+<p>New projects will be listed here as they start. <a href="#join">Propose one</a> and we will build it in the open.</p>
 </div>
-</section>
-
-<section id="contribute">
-<h2>Contribute</h2>
-<p style="max-width:46em">Issues and pull requests are welcome. Changes land in the main branch through pull requests only. Try a skill on a topic of your own and tell us what broke or what you would want next.</p>
-<pre>git clone https://github.com/aiskills-dev/skillcraft
-cd skillcraft
-pip install -r requirements.txt</pre>
 </section>
 <footer>MIT · <a href="https://github.com/aiskills-dev">github.com/aiskills-dev</a> · <a href="https://github.com/aiskills-dev/skillcraft">skillcraft</a></footer>
 </div>

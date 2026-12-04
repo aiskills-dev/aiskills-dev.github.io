@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Skills: open-source skills for AI agents</title>
+<meta name="description" content="AI Skills is an open-source organization building agent skills: reusable, documented workflows that AI agents can follow. First project: skillcraft, vertical explainer videos from a script.">
+<link rel="canonical" href="https://aiskills-dev.github.io/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Skills">
+<meta property="og:title" content="AI Skills: open-source skills for AI agents">
+<meta property="og:description" content="Reusable, documented workflows that AI agents can follow. First project: skillcraft, short vertical explainer videos.">
+<meta property="og:url" content="https://aiskills-dev.github.io/">
+<meta property="og:image" content="https://aiskills-dev.github.io/skillcraft/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Skills: open-source skills for AI agents">
+<meta name="twitter:description" content="Reusable, documented workflows that AI agents can follow. First project: skillcraft.">
+<meta name="twitter:image" content="https://aiskills-dev.github.io/skillcraft/assets/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aiskills-dev.github.io/#org","name":"AI Skills","url":"https://aiskills-dev.github.io/","sameAs":["https://github.com/aiskills-dev"],"description":"Open-source organization building agent skills: reusable, documented workflows for AI agents."},{"@type":"WebSite","name":"AI Skills","url":"https://aiskills-dev.github.io/","publisher":{"@id":"https://aiskills-dev.github.io/#org"}},{"@type":"SoftwareSourceCode","name":"skillcraft","codeRepository":"https://github.com/aiskills-dev/skillcraft","programmingLanguage":["Python","JavaScript"],"license":"https://opensource.org/licenses/MIT","url":"https://aiskills-dev.github.io/skillcraft/","description":"Vertical explainer video generator with word-synced captions, packaged as an agent Skill.","author":{"@id":"https://aiskills-dev.github.io/#org"}}]}</script>
+<style>
+@font-face{font-family:Sans;src:url(https://aiskills-dev.github.io/skillcraft/assets/fonts/sans.ttf);font-weight:200 800;font-display:swap}
+@font-face{font-family:Mono;src:url(https://aiskills-dev.github.io/skillcraft/assets/fonts/mono.ttf);font-weight:100 800;font-display:swap}
+:root{--lime:#c8f542;--ink:#0a0a0a;--paper:#f6f7f2;--pink:#f43f8a}
+*{box-sizing:border-box;margin:0}
+body{font:500 18px/1.55 Sans,system-ui,sans-serif;color:var(--ink);background:var(--paper);background-image:linear-gradient(#0000000a 1px,transparent 1px),linear-gradient(90deg,#0000000a 1px,transparent 1px);background-size:32px 32px}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+nav b{font:800 22px Mono,monospace}
+nav .r{display:flex;gap:18px;align-items:center;font-size:15px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:40px 0 70px}
+h1{font:800 clamp(40px,6vw,76px)/1.02 Sans,system-ui,sans-serif;letter-spacing:-.03em}
+mark{background:var(--lime);padding:0 .12em;border-radius:.14em;color:var(--ink)}
+.sub{margin-top:22px;max-width:34em;font-size:20px}
+.cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-block;border:2.5px solid var(--ink);border-radius:14px;padding:12px 20px;font-weight:800;text-decoration:none;background:var(--ink);color:var(--lime)}
+.btn.alt{background:#fff;color:var(--ink)}
+.phone{justify-self:center;width:min(300px,80vw);border:8px solid var(--ink);border-radius:36px;overflow:hidden;background:#000;box-shadow:12px 12px 0 var(--lime)}
+.phone video{display:block;width:100%;height:auto}
+section{padding:70px 0}
+h2{font:800 clamp(28px,4vw,46px)/1.05 Sans,system-ui,sans-serif;letter-spacing:-.02em;margin-bottom:26px}
+.lab{font:800 13px Mono,monospace;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+.card{background:#fff;border:2.5px solid var(--ink);border-radius:16px;padding:22px;box-shadow:6px 6px 0 var(--ink)}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.proj h3{font:800 30px Mono,monospace;margin-bottom:8px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tags span{font:700 13px Mono,monospace;border:2px solid var(--ink);border-radius:999px;padding:2px 12px;background:var(--paper)}
+.strip{display:flex;gap:16px;overflow-x:auto;padding:6px 4px 22px;scroll-snap-type:x mandatory}
+.strip figure{flex:0 0 170px;scroll-snap-align:start}
+.strip img{width:170px;height:auto;border:4px solid var(--ink);border-radius:20px;display:block;background:#fff}
+.strip figcaption{font:600 12px Mono,monospace;margin-top:6px}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.vids a{display:block;background:#fff;border:2.5px solid var(--ink);border-radius:14px;padding:14px;text-decoration:none}
+.vids b{display:block;font-family:Mono,monospace}
+.what{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.what .card{box-shadow:none}
+.what q{display:inline-block;background:var(--pink);color:#fff;font:800 18px Sans,system-ui,sans-serif;padding:2px 12px;border-radius:999px;quotes:none;margin-bottom:8px}
+.next{border:2.5px dashed var(--ink);border-radius:16px;padding:26px;background:#ffffffaa}
+pre{background:#fff;border:2.5px solid var(--ink);border-radius:14px;padding:18px;overflow:auto;font:500 13.5px/1.6 Mono,monospace;box-shadow:6px 6px 0 var(--ink)}
+footer{padding:50px 0 70px;font-size:15px}
+@media(max-width:820px){.hero,.proj,.what,.vids{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>ai skills</b><div class="r"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contribute">Contribute</a><a href="https://github.com/aiskills-dev">GitHub</a></div></nav>
+<header class="hero">
+<div>
+<h1>Open-source <mark>skills</mark> for AI agents.</h1>
+<p class="sub">AI Skills builds agent skills: small, documented workflows with clear inputs, outputs and checks, so an AI agent does the same job the same way every time. Everything here is open source and MIT licensed.</p>
+<div class="cta"><a class="btn" href="https://github.com/aiskills-dev">See the repos on GitHub</a><a class="btn alt" href="#projects">First project: skillcraft</a></div>
+</div>
+<div class="phone"><video src="https://aiskills-dev.github.io/skillcraft/videos/rewindcraft.mp4" poster="https://aiskills-dev.github.io/skillcraft/assets/gallery/rewind-hook.jpg" controls playsinline preload="none" aria-label="skillcraft example video"></video></div>
+</header>
+
+<section id="about">
+<h2>What is an agent skill?</h2>
+<div class="what">
+<div class="card"><q>inputs</q><p>What the agent needs before it starts: a topic, an audience, a source of facts.</p></div>
+<div class="card"><q>steps</q><p>A written procedure the agent follows, with the tools and commands to run.</p></div>
+<div class="card"><q>checks</q><p>What to verify before delivery, and when a human reviews the result.</p></div>
+</div>
+<p style="margin-top:18px;max-width:46em">A skill lives in a plain repository: a <code>SKILL.md</code> file next to the code it uses. You can read it, fork it and change it. Agents that support skills load it when the task calls for it.</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="proj">
+<div class="card">
+<div class="lab">Project 01</div>
+<h3>skillcraft</h3>
+<p>Turns a script and a few scene blocks into a vertical 9:16 MP4 with narration, word-by-word captions and a progress bar. It ships as an agent skill, so an agent can take a technical topic and produce the video, with a human reviewing it before anything is posted.</p>
+<div class="tags"><span>Python</span><span>JavaScript</span><span>ffmpeg</span><span>MIT</span></div>
+<div class="cta"><a class="btn" href="https://github.com/aiskills-dev/skillcraft">Repository</a><a class="btn alt" href="https://aiskills-dev.github.io/skillcraft/">Project page</a></div>
+</div>
+<div>
+<div class="lab">Frames from the example videos</div>
+<div class="strip">
+<figure><img loading="lazy" src="https://aiskills-dev.github.io/skillcraft/assets/gallery/rewind-hook.jpg" alt="Frame from the rewindcraft example video" width="360" height="640"><figcaption>rewindcraft</figcaption></figure>
+<figure><img loading="lazy" src="https://aiskills-dev.github.io/skillcraft/assets/gallery/vox-voices.jpg" alt="Frame from the voxcraft example video" width="360" height="640"><figcaption>voxcraft</figcaption></figure>
+<figure><img loading="lazy" src="https://aiskills-dev.github.io/skillcraft/assets/gallery/oss-search.jpg" alt="Frame from the open source store example video" width="360" height="640"><figcaption>open source store</figcaption></figure>
+<figure><img loading="lazy" src="https://aiskills-dev.github.io/skillcraft/assets/gallery/rec-api.jpg" alt="Frame from the receita example video" width="360" height="640"><figcaption>receita</figcaption></figure>
+</div>
+</div>
+</div>
+
+<h2 style="margin-top:50px;font-size:30px">Watch examples</h2>
+<div class="vids">
+<a href="https://aiskills-dev.github.io/skillcraft/videos/repo-janela.mp4"><b>repo showcase</b>a repo in a browser window, narrated</a>
+<a href="https://aiskills-dev.github.io/skillcraft/videos/duvida-framework.mp4"><b>dev question</b>what is a framework</a>
+<a href="https://aiskills-dev.github.io/skillcraft/videos/rewindcraft.mp4"><b>rewindcraft</b>GitHub commit graph as a card</a>
+<a href="https://aiskills-dev.github.io/skillcraft/videos/tpl-top-5.mp4"><b>top 5</b>template: ranked list</a>
+<a href="https://aiskills-dev.github.io/skillcraft/videos/tpl-passo-a-passo.mp4"><b>step by step</b>template: how-to</a>
+<a href="https://aiskills-dev.github.io/skillcraft/videos/tpl-mito-vs-fato.mp4"><b>myth vs fact</b>template: side-by-side claims</a>
+</div>
+<p style="margin-top:16px">The example videos are narrated in Brazilian Portuguese. More on the <a href="https://aiskills-dev.github.io/skillcraft/#videos">skillcraft page</a>.</p>
+</section>
+
+<section>
+<div class="next">
+<div class="lab">Next</div>
+<h2 style="font-size:32px;margin-bottom:12px">More skills are coming.</h2>
+<p>New skill repos will be listed here as they are published. Until then, skillcraft is the only one.</p>
+</div>
+</section>
+
+<section id="contribute">
+<h2>Contribute</h2>
+<p style="max-width:46em">Issues and pull requests are welcome. Changes land in the main branch through pull requests only. Try a skill on a topic of your own and tell us what broke or what you would want next.</p>
+<pre>git clone https://github.com/aiskills-dev/skillcraft
+cd skillcraft
+pip install -r requirements.txt</pre>
+</section>
+<footer>MIT · <a href="https://github.com/aiskills-dev">github.com/aiskills-dev</a> · <a href="https://github.com/aiskills-dev/skillcraft">skillcraft</a></footer>
+</div>
+</body>
+</html>
